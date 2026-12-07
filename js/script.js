@@ -207,7 +207,10 @@ const SEED_REFLECTIONS = {
       date: '18 Sep 2022',
       text: 'A daughter\'s curiosity preserved forever. Time flies so fast, but this photograph will keep that innocence alive.'
     }
-  ]
+  ],
+  'soaring-free': [],
+  'quiet-visitor': [],
+  'after-the-rain': []
 };
 
 function escapeHtml(str) {

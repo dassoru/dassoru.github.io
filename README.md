@@ -32,6 +32,7 @@ dassoru.github.io/ (repository root)
 │   └── script.js             <-- Mobile menu toggle, keyboard navigation, & portfolio filter
 ├── photography/
 │   ├── index.html            <-- Filterable portfolio gallery (All, Wildlife, Nature, Travel, People)
+│   ├── after-the-rain-polgahawela.html
 │   ├── backwaters-boat-ride.html
 │   ├── birds-by-the-water.html
 │   ├── blood-is-thicker-than-water.html
@@ -39,6 +40,8 @@ dassoru.github.io/ (repository root)
 │   ├── innocent-smile-at-the-paddy-field.html
 │   ├── just-curious.html
 │   ├── patience-waterside-bird.html
+│   ├── quiet-visitor-polgahawela.html
+│   ├── soaring-free-trincomalee.html
 │   ├── vibe-in-the-trees.html
 │   └── wild-flowers-golden-light.html
 ├── photos/                   <-- Optimized high-res WebP photographs for detail pages
